@@ -1,5 +1,8 @@
 // Save the Burnt Rice: A Three-Step Kitchen Rescue — make.fun entry. Writes $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
 // Zero dependencies, no network, deterministic.
+// Writer notes: character gate checked before the file is written,
+// keeping all three rescue steps inside one short entry.
+// Local runs use MAKEFUN_OUTPUT_DIR for byte-identical checks.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { entry } from "./entry.ts";
